@@ -1,6 +1,6 @@
 # Troubleshooting
 
-[Start guide](00-start-here.md) · [Course home](../README.md) · [Open an issue](https://github.com/azz-kikkr/intro-to-networking-labs/issues)
+[Start guide](00-start-here.md) · [Course home](../README.md) · [Open an issue](https://github.com/yuvdeeplabs/intro-to-networking-labs/issues)
 
 Start with the runner's `doctor` command. It checks the environment the lab actually needs and is more useful than guessing from a later symptom.
 
@@ -43,7 +43,7 @@ Keep the repository in the WSL2 Linux filesystem. Move to your Linux home direct
 
 ```bash
 cd
-git clone https://github.com/azz-kikkr/intro-to-networking-labs.git
+git clone https://github.com/yuvdeeplabs/intro-to-networking-labs.git
 cd intro-to-networking-labs
 ```
 
@@ -142,7 +142,7 @@ Inside `vtysh`, inspect `show bgp summary`, `show ip bgp`, and `show running-con
 
 ## Report a reproducible problem
 
-If the issue remains, [open a GitHub issue](https://github.com/azz-kikkr/intro-to-networking-labs/issues) with:
+If the issue remains, [open a GitHub issue](https://github.com/yuvdeeplabs/intro-to-networking-labs/issues) with:
 
 - operating system and version
 - `uname -a` output for Linux or WSL2
