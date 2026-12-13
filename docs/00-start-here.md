@@ -35,7 +35,7 @@ Never use a production host. Act 1 creates privileged virtual networking objects
 Open a terminal inside Ubuntu for Act 1, or on your Docker host for Act 2.
 
 ```bash
-git clone https://github.com/azz-kikkr/intro-to-networking-labs.git
+git clone https://github.com/yuvdeeplabs/intro-to-networking-labs.git
 cd intro-to-networking-labs
 chmod +x scripts/*.sh tests/*.sh
 ```

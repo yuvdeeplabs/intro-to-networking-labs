@@ -1,6 +1,6 @@
 # Networking Zero to Hero Labs
 
-[![Course checks](https://github.com/azz-kikkr/intro-to-networking-labs/actions/workflows/checks.yml/badge.svg)](https://github.com/azz-kikkr/intro-to-networking-labs/actions/workflows/checks.yml)
+[![Course checks](https://github.com/yuvdeeplabs/intro-to-networking-labs/actions/workflows/checks.yml/badge.svg)](https://github.com/yuvdeeplabs/intro-to-networking-labs/actions/workflows/checks.yml)
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-2ea44f.svg)](LICENSE)
 [![Course content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-2ea44f.svg)](LICENSE-CONTENT)
 [![Version](https://img.shields.io/badge/version-1.1.4-blue.svg)](VERSION)
@@ -88,7 +88,7 @@ Never run Act 1 on a production host. Docker can change bridge packet-filtering 
 ### 1. Clone the course
 
 ```bash
-git clone https://github.com/azz-kikkr/intro-to-networking-labs.git
+git clone https://github.com/yuvdeeplabs/intro-to-networking-labs.git
 cd intro-to-networking-labs
 chmod +x scripts/*.sh tests/*.sh
 ```
@@ -202,7 +202,7 @@ A release-quality run ends with `failed 0, skipped 0` and no remaining `mls1` na
 
 ## Help and contributing
 
-Start with [Troubleshooting](docs/troubleshooting.md). If the problem remains, [open an issue](https://github.com/azz-kikkr/intro-to-networking-labs/issues) and include:
+Start with [Troubleshooting](docs/troubleshooting.md). If the problem remains, [open an issue](https://github.com/yuvdeeplabs/intro-to-networking-labs/issues) and include:
 
 - operating system and version
 - kernel version from `uname -a`
